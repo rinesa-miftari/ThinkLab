@@ -1,0 +1,266 @@
+.discussion-tabs {
+  display: flex;
+  gap: 19px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 5px;
+}
+.discussion-tabs button {
+  border: 0;
+  background: none;
+  padding: 0 0 12px;
+  color: #97a198;
+  font-size: 11px;
+}
+.discussion-tabs button.active {
+  color: var(--green-dark);
+  font-weight: 700;
+  border-bottom: 2px solid var(--green);
+}
+.discussion-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f2ef;
+  display: flex;
+  gap: 11px;
+}
+.discussion-avatar {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e8eee8;
+  color: #55765c;
+  font-weight: 700;
+  flex: none;
+}
+.discussion-body {
+  min-width: 0;
+  flex: 1;
+}
+.discussion-meta {
+  font-size: 9px;
+  color: #98a39b;
+}
+.discussion-meta b {
+  color: #51675a;
+}
+.discussion-body h4 {
+  font: 700 12px Manrope;
+  margin: 6px 0;
+}
+.discussion-body p {
+  font-size: 10px;
+  color: #78867d;
+  line-height: 1.6;
+  margin: 0;
+}
+.discussion-foot {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 9px;
+  color: #8d9a91;
+  font-size: 9px;
+}
+.groups-panel h3 {
+  font: 700 16px Manrope;
+  margin: 0 0 6px;
+}
+.small {
+  font-size: 10px;
+  line-height: 1.6;
+}
+.group-list {
+  margin-top: 17px;
+}
+.group-list > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #eff2ee;
+  padding: 12px 0;
+}
+.group-list > div span:nth-of-type(1) {
+  flex: 1;
+}
+.group-list b,
+.group-list small {
+  display: block;
+}
+.group-list b {
+  font-size: 10px;
+}
+.group-list small {
+  font-size: 9px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.group-list > div span:last-child {
+  color: #96a299;
+}
+.group-note {
+  margin-top: 16px;
+  background: #f4f6f1;
+  border-radius: 9px;
+  padding: 13px;
+  color: #75877a;
+  font: italic 11px/1.6 Manrope;
+}
+.calendar-panel {
+  padding: 22px;
+}
+.calendar-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.calendar-toolbar h2 {
+  font: 700 18px Manrope;
+  margin: 0 0 4px;
+}
+.calendar-controls {
+  display: flex;
+  gap: 5px;
+}
+.calendar-controls button {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 7px;
+  padding: 7px 11px;
+  color: #68796e;
+  font-size: 10px;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+.calendar-weekday {
+  text-align: center;
+  font-size: 9px;
+  color: #9aa59d;
+  padding: 8px 0;
+}
+.calendar-day {
+  min-height: 82px;
+  border: 1px solid #eff2ee;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  text-align: left;
+  color: var(--ink);
+  position: relative;
+}
+.calendar-day:hover {
+  background: #f8faf7;
+}
+.calendar-day.muted-day {
+  background: #fafbf9;
+  color: #c0c9c1;
+}
+.calendar-day.today {
+  border-color: #8ba990;
+  background: #f5f8f3;
+}
+.calendar-day.selected {
+  box-shadow: inset 0 0 0 1px var(--green);
+  background: #f1f6f0;
+}
+.day-number {
+  font-size: 10px;
+  font-weight: 700;
+}
+.day-event {
+  display: block;
+  margin-top: 7px;
+  border-radius: 3px;
+  background: #e8f0e8;
+  color: #55745d;
+  padding: 3px 4px;
+  font-size: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.day-event.blue-event {
+  background: #e9f1f3;
+  color: #5c7c87;
+}
+.day-event.ochre-event {
+  background: #f4eee6;
+  color: #92724f;
+}
+.selected-day-panel {
+  margin-top: 15px;
+}
+.empty-state {
+  padding: 18px;
+  text-align: center;
+  color: #9aa69d;
+  font-size: 11px;
+}
+.notes-layout {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 16px;
+}
+.notes-categories {
+  height: max-content;
+}
+.note-category {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  border: 0;
+  background: none;
+  padding: 10px 8px;
+  border-radius: 7px;
+  color: #829087;
+  text-align: left;
+  font-size: 11px;
+}
+.note-category.active {
+  background: #edf3ec;
+  color: #4d7156;
+  font-weight: 700;
+}
+.note-category span {
+  font-size: 9px;
+}
+.notes-search {
+  margin-bottom: 14px;
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.note-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 16px;
+  min-height: 145px;
+}
+.note-card .note-subject {
+  font-size: 9px;
+  color: var(--green);
+  font-weight: 700;
+}
+.note-card h3 {
+  font: 700 13px Manrope;
+  margin: 9px 0 6px;
+}
+.note-card p {
+  font-size: 10px;
+  color: #87938a;
+  line-height: 1.6;
+  margin: 0;
+}
+.note-card small {
+  display: block;
+  margin-top: 14px;
+  color: #a0aaa2;
+  font-size: 9px;
+}
