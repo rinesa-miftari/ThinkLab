@@ -1,0 +1,58 @@
+.auth-decoration {
+  display: flex;
+  gap: 12px;
+  margin-top: 35px;
+}
+.auth-decoration span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #eaf0e9;
+  color: #5d8066;
+  font-size: 22px;
+}
+.auth-decoration span:nth-child(2) {
+  background: #e8f0f2;
+  color: #5e8290;
+}
+.auth-decoration span:nth-child(3) {
+  background: #f4eee6;
+  color: #a17c58;
+}
+.auth-card {
+  width: min(100%, 410px);
+  padding: 28px;
+}
+.auth-card h2 {
+  font: 700 22px Manrope;
+  margin: 0 0 5px;
+}
+.auth-card > .muted {
+  font-size: 11px;
+  margin: 0 0 22px;
+}
+.password-wrap {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.password-wrap:focus-within {
+  border-color: #8eae94;
+}
+.password-wrap input {
+  border: 0 !important;
+  box-shadow: none !important;
+  flex: 1;
+  min-width: 0;
+}
+.show-password {
+  border: 0;
+  background: #f7f8f4;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 0 12px;
+}
