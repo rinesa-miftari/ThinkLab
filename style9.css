@@ -1,0 +1,80 @@
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  color: #78867d;
+  margin: 8px 0 15px;
+}
+.check-row input {
+  accent-color: var(--green);
+}
+.auth-switch {
+  text-align: center;
+  font-size: 10px;
+  color: #829087;
+  margin: 17px 0 0;
+}
+.auth-switch a {
+  color: var(--green-dark);
+  font-weight: 700;
+}
+.form-message {
+  font-size: 11px;
+  color: var(--green-dark);
+  min-height: 15px;
+  margin-bottom: 0;
+}
+.modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #263b3266;
+  z-index: 20;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal-backdrop.open {
+  display: flex;
+}
+.modal {
+  position: relative;
+  background: #fff;
+  border-radius: 15px;
+  padding: 27px;
+  width: min(100%, 440px);
+  box-shadow: 0 20px 70px #1f352b30;
+}
+.modal h2 {
+  font: 700 21px Manrope;
+  margin: 0 0 20px;
+}
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 15px;
+  border: 0;
+  background: none;
+  font-size: 23px;
+  color: #87938a;
+}
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  opacity: 0;
+  pointer-events: none;
+  background: #304f3c;
+  color: white;
+  border-radius: 8px;
+  padding: 11px 17px;
+  font-size: 11px;
+  z-index: 30;
+  transition: 0.25s;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
