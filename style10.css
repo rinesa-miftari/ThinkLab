@@ -1,0 +1,75 @@
+@media (max-width: 1100px) {
+  .main-content {
+    padding: 0 28px;
+  }
+  .sidebar {
+    width: 220px;
+  }
+  .main-content {
+    margin-left: 220px;
+  }
+  .course-grid,
+  .all-courses-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-lower,
+  .community-layout,
+  .profile-layout,
+  .notes-layout {
+    grid-template-columns: 1fr;
+  }
+  .notes-categories {
+    height: auto;
+  }
+  .hero-art {
+    right: 0;
+    width: 45%;
+  }
+  .auth-wrap {
+    gap: 4%;
+  }
+}
+@media (max-width: 760px) {
+  .sidebar {
+    position: static;
+    inset: auto;
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 18px 16px;
+  }
+  .brand {
+    padding: 0 7px 18px;
+  }
+  .upgrade-card {
+    display: none;
+  }
+  .sidebar-bottom {
+    margin-top: 14px;
+  }
+  .main-content {
+    margin-left: 0;
+    padding: 0 18px;
+  }
+  .topbar {
+    height: 60px;
+  }
+  .page {
+    padding-top: 27px;
+  }
+
+  .welcome-row,
+  .page-heading,
+  .filter-row,
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .welcome-row h1 {
+    font-size: 23px;
+  }
+  .page-heading h1 {
+    font-size: 24px;
+  }
+}
