@@ -1,0 +1,61 @@
+@media (max-width: 480px) {
+  .main-content {
+    padding: 0 13px;
+  }
+  .streak {
+    display: none;
+  }
+  .welcome-row h1 {
+    font-size: 22px;
+  }
+  .hero-copy h2 {
+    font-size: 23px;
+  }
+  .hero-copy p {
+    max-width: 100%;
+    line-height: 1.5;
+  }
+  .section-heading h2 {
+    font-size: 15px;
+  }
+  .dashboard-lower {
+    gap: 10px;
+  }
+  .panel {
+    padding: 15px;
+  }
+  .page-heading .button {
+    align-self: flex-start;
+  }
+  .calendar-panel {
+    padding: 12px 8px;
+  }
+  .calendar-day {
+    min-height: 53px;
+    padding: 4px;
+  }
+  .day-event {
+    padding: 2px;
+  }
+  .calendar-weekday {
+    font-size: 8px;
+  }
+  .footer {
+    font-size: 8px;
+  }
+  .filter-chips {
+    gap: 0;
+  }
+  .chip {
+    padding: 7px 9px;
+  }
+  .notes-categories {
+    padding: 12px;
+  }
+  .top-note {
+    display: none;
+  }
+  .auth-card {
+    padding: 20px;
+  }
+}
